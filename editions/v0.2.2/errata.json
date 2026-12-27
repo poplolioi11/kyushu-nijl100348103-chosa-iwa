@@ -1,0 +1,29 @@
+{
+  "base_version": "0.2.1",
+  "version": "0.2.2",
+  "base_version_doi": "10.5281/zenodo.25692314",
+  "concept_doi": "10.5281/zenodo.24401060",
+  "base_archive_sha256": "369bfdbb7b1329a3d0466f0e463a8db3c3e2f2fe0554ecd5edc1aae7a5738294",
+  "position_convention": "Zero-based offsets in the previous marked column. End excluded.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 30,
+      "unit": "f30-r-c08",
+      "start": 6,
+      "end": 7,
+      "before": "鴃",
+      "after": "鵙",
+      "decision": "採用",
+      "reason": "「今譯」與「舌」間左部為目形框，內有橫筆，下有分開的兩筆，右為鳥。左右次序與部件俱合「鵙」。",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100348103/v4/KYUS/KYUS-01117/KYUS-01117-00029.tif/full/2000,/0/default.jpg",
+      "source_image_sha256": "be95a0a3af656811f07f1dd054af1868d5f7ed510a0066135cdc5b6311877c13",
+      "bbox_xyxy": [
+        1195,
+        370,
+        1245,
+        1108
+      ]
+    }
+  ]
+}

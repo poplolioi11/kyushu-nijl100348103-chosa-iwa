@@ -1,0 +1,58 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24401205",
+  "concept_doi": "10.5281/zenodo.24401060",
+  "base_archive_sha256": "b82e01b883d4859607daba9478031cf98e1ba3ac1582af8267adae35bd943bbc",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 26,
+      "unit": "f26-l-c03",
+      "start": 6,
+      "end": 7,
+      "before": "蹇",
+      "after": "謇",
+      "decision": "採用",
+      "reason": "「語言」下字的下部可辨橫畫和口，與同欄「言」對看取謇。",
+      "source_image_sha256": "38077cfa40e0f6679d69308a4aa5cab8d2634413f92bb9d923f3dae895e9a86e",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100348103/v4/KYUS/KYUS-01117/KYUS-01117-00025.tif/full/2000,/0/default.jpg",
+      "bbox_xyxy": [
+        681,
+        230,
+        905,
+        1248
+      ]
+    },
+    {
+      "id": "C002",
+      "frame": 26,
+      "unit": "f26-l-c03",
+      "start": 17,
+      "end": 18,
+      "before": "尿",
+      "after": "屎",
+      "decision": "採用",
+      "reason": "「遺」下字，尸內可辨兩點相向，中橫穿豎，下分撇捺，作米。另核館方全尺寸圖。",
+      "source_image_sha256": "38077cfa40e0f6679d69308a4aa5cab8d2634413f92bb9d923f3dae895e9a86e",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100348103/v4/KYUS/KYUS-01117/KYUS-01117-00025.tif/full/2000,/0/default.jpg",
+      "bbox_xyxy": [
+        681,
+        230,
+        905,
+        1248
+      ],
+      "full_resolution": "https://kokusho.nijl.ac.jp/api/iiif/100348103/v4/KYUS/KYUS-01117/KYUS-01117-00025.tif/full/full/0/default.jpg",
+      "detail_sha256": "5af96fe61b08aff0fccfb69b1c1e58edb3d76647fe1cc1cbf10294665cc7e3d2",
+      "detail_bbox": [
+        1665,
+        968,
+        1901,
+        2486
+      ]
+    }
+  ]
+}
